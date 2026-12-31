@@ -7,7 +7,6 @@ import About from "./pages/About";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
 import Contact from "./pages/Contact";
-
 const read = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 const save = (k, v) => { try { localStorage.setItem(k, v); } catch { /* storage blocked */ } };
 
@@ -42,7 +41,7 @@ export default function App() {
     <>
       <header className="bar sticky top-0 z-40">
         <div className="wrap flex h-16 items-center justify-between gap-4">
-          <Link to="/" className="font-extrabold">SaeedMohamed</Link>
+          <Link to="/" className="font-extrabold">{lang === 'en' ? text.en.name : text.ar.name}</Link>
           <nav className="hidden gap-8 md:flex">{nav}</nav>
           <div className="flex items-center gap-4">
             {langBtn}

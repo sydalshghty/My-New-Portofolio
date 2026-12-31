@@ -13,8 +13,8 @@ export const text = {
   en: {
     name: "Saeed Mohamed", role: "Front-end engineer", other: "العربية",
     nav: ["Home", "Projects", "Contact"],
-    title: "I build fast, clear web interfaces",
-    intro: "Front-end engineer in Cairo, working with React, Redux Toolkit and Tailwind CSS. Open to freelance projects and full-time roles.",
+    title: "Creating Modern Websites That Grow Your Business",
+    intro: "Web Developer specializing in Front-End Development using React.js and Tailwind CSS, and Back-End Development using Node.js and Express.js, with MongoDB and Mongoose.",
     view: "View projects", talk: "Contact me",
     aboutH: "About me",
     about: "I turn designs and ideas into responsive web apps, from online stores to admin dashboards. I care about code that stays easy to read and extend, and interfaces that work well on every screen.",
@@ -31,9 +31,9 @@ export const text = {
   ar: {
     name: "سعيد محمد", role: "مهندس واجهات أمامية", other: "English",
     nav: ["الرئيسية", "المشاريع", "تواصل"],
-    title: "أبني واجهات ويب سريعة وواضحة",
-    intro: "مهندس واجهات أمامية من القاهرة، أعمل بـ React وRedux Toolkit وTailwind CSS. متاح للعمل الحر والوظائف بدوام كامل.",
-    view: "شاهد المشاريع", talk: "تواصل معي",
+    title: "أصمّم وأطوّر مواقع إلكترونية عصرية تساعد أعمالك على النمو.",
+    intro: "مطور مواقع ويب متخصص في تطوير الواجهات الأمامية (Front-End) باستخدام React.js وTailwind CSS، والواجهات الخلفية (Back-End) باستخدام Node.js وExpress.js، وقواعد البيانات MongoDB وMongoose.",
+    view: "تصفح المشاريع", talk: "تواصل معي",
     aboutH: "نبذة عني",
     about: "أحوّل التصميمات والأفكار إلى تطبيقات ويب متجاوبة، من المتاجر الإلكترونية إلى لوحات التحكم. أهتم بكود يسهل قراءته وتطويره، وبواجهات تعمل جيدًا على كل الشاشات.",
     servicesH: "ما الذي أبنيه لك",
@@ -70,10 +70,14 @@ export const resume = {
   },
 };
 export const ui = {
-  en: { badge: "Available for work", h1: ["Crafting ", "High-Performance", " Web Experiences"], arsenal: "Technical Arsenal", featured: "Featured Projects", sub: "Real projects, live and with source code.", viewAll: "View all projects", works: "Selected Works",
+  en: {
+    badge: "Available for work", h1: ["Creating ", "Modern Websites", " That Grow Your Business"], arsenal: "Technical Arsenal", featured: "Featured Projects", sub: "Real projects, live and with source code.", viewAll: "View all projects", works: "Selected Works",
     qH: "Engineered for Quality", q: [["Responsive first", "Consistent layouts on desktop, tablet and mobile."], ["Maintainable code", "Reusable components and clear state with Redux Toolkit."]],
-    build: ["Let’s build ", "something great", "."], info: "Direct Info", social: "Social Channels", email: "Email", loc: "Location", avail: "Available for Work", availP: "Open to freelance and full-time roles.", send: "Send a Message" },
-  ar: { badge: "متاح للعمل", h1: ["أصنع تجارب ويب ", "عالية الأداء", ""], arsenal: "ترسانتي التقنية", featured: "أبرز المشاريع", sub: "مشاريع حقيقية بمعاينة حية وكود المصدر.", viewAll: "كل المشاريع", works: "أعمال مختارة",
+    build: ["Let’s build ", "something great", "."], info: "Direct Info", social: "Social Channels", email: "Email", loc: "Location", avail: "Available for Work", availP: "Open to freelance and full-time roles.", send: "Send a Message"
+  },
+  ar: {
+    badge: "متاح للعمل", h1: ["أصمّم وأطوّر", "مواقع إلكترونية عصرية", "تساعد أعمالك على النمو."], arsenal: "ترسانتي التقنية", featured: "أبرز المشاريع", sub: "مشاريع حقيقية بمعاينة حية وكود المصدر.", viewAll: "كل المشاريع", works: "أعمال مختارة",
     qH: "مبني بجودة", q: [["متجاوب من البداية", "تصميم متناسق على الكمبيوتر والتابلت والموبايل."], ["كود سهل التطوير", "مكونات قابلة لإعادة الاستخدام وإدارة حالة واضحة بـ Redux Toolkit."]],
-    build: ["خلينا نبني ", "حاجة مميزة", " سوا"], info: "بيانات التواصل", social: "حساباتي", email: "البريد", loc: "الموقع", avail: "متاح للعمل", availP: "متاح للعمل الحر والوظائف بدوام كامل.", send: "أرسل رسالة" },
+    build: ["خلينا نبني ", "حاجة مميزة", " سوا"], info: "بيانات التواصل", social: "حساباتي", email: "البريد", loc: "الموقع", avail: "متاح للعمل", availP: "متاح للعمل الحر والوظائف بدوام كامل.", send: "أرسل رسالة"
+  },
 };

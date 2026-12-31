@@ -17,21 +17,23 @@ export default function Home({ t, lang }) {
   const u = ui[lang];
   return (
     <>
-      <section className="bg-gradient-to-br from-[#EEF2FF] to-transparent dark:from-[#0B1C30]">
+      <section className="bg-linear-to-br from-[#EEF2FF] to-transparent dark:from-[#0B1C30]">
         <div className="sec grid items-center gap-12 md:grid-cols-[1.6fr_1fr]">
           <div>
             <span className="tag">{u.badge}</span>
-            <h1 className="my-5 text-4xl font-extrabold leading-tight md:text-5xl md:leading-tight">{u.h1[0]}<span className="accent">{u.h1[1]}</span>{u.h1[2]}</h1>
-            <p className="muted mb-8 max-w-xl">{t.intro}</p>
-            <div className="flex flex-wrap gap-4">
+            <h1 className="my-5 text-xl font-bold  md:text-3xl">{u.h1[0]}<span className="accent">{u.h1[1]}</span>{u.h1[2]}</h1>
+            <p className="text-[13px] lg:text-[15px]  mb-8 max-w-xl">{t.intro}</p>
+            <div className="flex flex-wrap gap-2 lg:gap-4">
               <Link to="/projects" className="btn">{t.view}</Link>
               <Link to="/contact" className="ghost">{t.talk}</Link>
               <a href={cv} download className="ghost">{resume[lang].download}</a>
             </div>
           </div>
-          <div className="card mx-auto aspect-[3/4] w-full max-w-64 overflow-hidden">
-            <img src={photo} alt={t.name} className="h-full w-full bg-[#4F46E5] object-cover object-[50%_75%] dark:bg-[#8083FF]" />
+          {/*
+          <div className="card">
+            <img src={photo} alt={t.name} className="h-full w-full  object-contain" />
           </div>
+        */}
         </div>
       </section>
 

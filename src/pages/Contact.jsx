@@ -25,20 +25,20 @@ export default function Contact({ t, lang }) {
         <div className="card p-6">
           <h2 className="mb-5 text-lg font-bold">{u.send}</h2>
           <form onSubmit={send} className="grid gap-5 sm:grid-cols-2">
-        <label className="flex flex-col gap-2 text-sm font-semibold">{t.fName}
-          <input required value={name} onChange={(e) => setName(e.target.value)} className={field} />
-        </label>
-        <label className="flex flex-col gap-2 text-sm font-semibold">{u.email}
-          <input type="email" dir="ltr" value={email} onChange={(e) => setEmail(e.target.value)} className={field} />
-        </label>
-        <label className="flex flex-col gap-2 text-sm font-semibold sm:col-span-2">{t.fMsg}
-          <textarea required rows={5} value={msg} onChange={(e) => setMsg(e.target.value)} className={field} />
-        </label>
-        <div className="flex flex-wrap gap-4 sm:col-span-2">
-          <button className="btn" value="wa">{t.wa}</button>
-          <button className="ghost" value="mail">{t.mail}</button>
-        </div>
-      </form>
+            <label className="flex flex-col gap-2 text-sm font-semibold">{t.fName}
+              <input required value={name} onChange={(e) => setName(e.target.value)} className={field} />
+            </label>
+            <label className="flex flex-col gap-2 text-sm font-semibold">{u.email}
+              <input type="email" dir="ltr" value={email} onChange={(e) => setEmail(e.target.value)} className={field} />
+            </label>
+            <label className="flex flex-col gap-2 text-sm font-semibold sm:col-span-2">{t.fMsg}
+              <textarea required rows={5} value={msg} onChange={(e) => setMsg(e.target.value)} className={field} />
+            </label>
+            <div className="flex flex-wrap gap-4 sm:col-span-2">
+              <button className="btn" value="wa">{t.wa}</button>
+              <button className="ghost" value="mail">{t.mail}</button>
+            </div>
+          </form>
         </div>
         <div className="flex flex-col gap-4">
           <div className="card p-5">
