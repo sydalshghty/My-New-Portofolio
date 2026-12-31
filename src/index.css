@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { font-family: "Inter", "Alexandria", sans-serif; @apply bg-[#F8F9FB] text-[#0F172A] dark:bg-[#031427] dark:text-[#D3E4FE]; }
+  :focus-visible { outline: 2px solid #6366F1; outline-offset: 3px; }
+}
+@utility wrap { @apply mx-auto max-w-6xl px-5; }
+@layer components {
+  .sec { @apply wrap py-14 md:py-20; }
+  .h2 { @apply mb-8 text-2xl font-bold md:text-3xl; }
+  .muted { @apply leading-relaxed text-slate-600 dark:text-[#C7C4D7]; }
+  .card { @apply rounded-lg border border-slate-200 bg-white dark:border-[#464554]/60 dark:bg-[#0B1C30]; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md border border-transparent bg-[#4F46E5] px-6 py-3 text-sm font-semibold text-white dark:bg-[#C0C1FF] dark:text-[#1000A9]; }
+  .ghost { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md border border-slate-300 px-6 py-3 text-sm font-semibold dark:border-[#464554]; }
+  .accent { @apply text-[#4F46E5] dark:text-[#8083FF]; }
+  .tag { @apply rounded bg-[#EEF2FF] px-2 py-1 text-[11px] font-semibold uppercase text-[#4F46E5] dark:bg-[#26364A] dark:text-[#C7C4D7]; }
+  .bar { @apply border-b border-slate-200 bg-white dark:border-[#1E293B] dark:bg-[#020617]; }
+}
